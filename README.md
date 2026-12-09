@@ -42,6 +42,7 @@ US$ per 1M tokens, input / output.
 | Venice | DeepSeek V4.1 Flash Uncensored | 0.33 / 1.32 | |
 | Venice | Abliterated Large Flash | 1.25 / 2.50 | |
 | Refuseless | `glm-5.3-flash-abliterated` | Not published | Price not listed in the public docs |
+| [Nodecode](https://nodecode.ai/cyber) | `nodecode-cyber-v1` (DeepSeek V4.1 Flash 1017, abliterated) | 0.33 / 1.32 | Cache read 0.009, 1,048,576 context, OpenAI and Anthropic formats; weight edit (abliteration), per the provider |
 | [OrcaRouter](https://www.orcarouter.ai) | OrcaCyber GLM 5.3 Flash | Not published per token | Publishes its weights and refusal-rate method on Hugging Face |
 
 For price alone on the Flash tier, NanoGPT and MagmaRouter are the cheapest options listed here.
@@ -77,6 +78,7 @@ Read on 2026-10-27.
 - abliteration.ai and MagmaRouter: [magmarouter.com/alternatives/abliteration-ai](https://magmarouter.com/alternatives/abliteration-ai/).
 - Venice: [docs.venice.ai/overview/pricing](https://docs.venice.ai/overview/pricing.md).
 - OrcaRouter: [orcarouter.ai](https://www.orcarouter.ai) model pages and [huggingface.co/orcarouter](https://huggingface.co/orcarouter).
+- Nodecode: `GET https://api.nodecode.ai/v1/models` and [nodecode.ai/pricing](https://nodecode.ai/pricing), read on 2026-12-10.
 - OpenRouter: `GET https://openrouter.ai/api/v1/models`.
 
 ## License
